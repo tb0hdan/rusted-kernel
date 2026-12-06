@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-02",
+  "generated_utc": "2026-12-06",
   "cloc_version": "2.06",
   "floor": "6.0",
   "source": "https://cdn.kernel.org/pub/linux/kernel",
@@ -340,11 +340,11 @@
       ]
     },
     {
-      "version": "6.1.193",
+      "version": "6.1.194",
       "series": "6.1",
-      "tarball": "linux-6.1.193.tar.xz",
-      "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.1.193.tar.xz",
-      "released": "2026-11-23",
+      "tarball": "linux-6.1.194.tar.xz",
+      "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.1.194.tar.xz",
+      "released": "2026-12-06",
       "files": 29,
       "bytes": 353491,
       "code": 4877,
@@ -493,31 +493,31 @@
           "code": 83
         }
       ],
-      "kernel_files": 69565,
-      "kernel_code": 25496650,
-      "kernel_comment": 4161632,
-      "kernel_blank": 4317899,
+      "kernel_files": 69568,
+      "kernel_code": 25501328,
+      "kernel_comment": 4163085,
+      "kernel_blank": 4318843,
       "languages": [
         {
           "language": "C",
           "files": 32010,
-          "code": 16786591,
-          "comment": 2584594,
-          "blank": 3268732
+          "code": 16790841,
+          "comment": 2585845,
+          "blank": 3269607
         },
         {
           "language": "C/C++ Header",
           "files": 23270,
-          "code": 6977975,
-          "comment": 1348962,
-          "blank": 702814
+          "code": 6978301,
+          "comment": 1349149,
+          "blank": 702862
         },
         {
           "language": "reStructuredText",
           "files": 3249,
-          "code": 432329,
+          "code": 432336,
           "comment": 63011,
-          "blank": 158036
+          "blank": 158038
         },
         {
           "language": "JSON",
@@ -529,14 +529,14 @@
         {
           "language": "YAML",
           "files": 2985,
-          "code": 249083,
+          "code": 249098,
           "comment": 13709,
-          "blank": 54347
+          "blank": 54349
         },
         {
           "language": "Assembly",
           "files": 1320,
-          "code": 228243,
+          "code": 228245,
           "comment": 100689,
           "blank": 47204
         },
@@ -550,16 +550,16 @@
         {
           "language": "Bourne Shell",
           "files": 896,
-          "code": 106587,
-          "comment": 18987,
-          "blank": 27250
+          "code": 106614,
+          "comment": 18989,
+          "blank": 27257
         },
         {
           "language": "make",
           "files": 2781,
-          "code": 49737,
+          "code": 49734,
           "comment": 11925,
-          "blank": 10872
+          "blank": 10869
         },
         {
           "language": "SVG",
@@ -578,7 +578,7 @@
         {
           "language": "Python",
           "files": 156,
-          "code": 32879,
+          "code": 32882,
           "comment": 6276,
           "blank": 6602
         },
@@ -713,6 +713,13 @@
           "files": 5,
           "code": 61,
           "comment": 26,
+          "blank": 13
+        },
+        {
+          "language": "Snakemake",
+          "files": 3,
+          "code": 51,
+          "comment": 13,
           "blank": 13
         },
         {
@@ -2549,11 +2556,11 @@
       ]
     },
     {
-      "version": "6.6.163",
+      "version": "6.6.164",
       "series": "6.6",
-      "tarball": "linux-6.6.163.tar.xz",
-      "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.163.tar.xz",
-      "released": "2026-11-23",
+      "tarball": "linux-6.6.164.tar.xz",
+      "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.164.tar.xz",
+      "released": "2026-12-06",
       "files": 61,
       "bytes": 663419,
       "code": 8704,
@@ -2730,31 +2737,31 @@
           "code": 152
         }
       ],
-      "kernel_files": 72063,
-      "kernel_code": 26508620,
-      "kernel_comment": 4290972,
-      "kernel_blank": 4477614,
+      "kernel_files": 72066,
+      "kernel_code": 26513674,
+      "kernel_comment": 4292596,
+      "kernel_blank": 4478624,
       "languages": [
         {
           "language": "C",
           "files": 32945,
-          "code": 17437795,
-          "comment": 2647013,
-          "blank": 3381297
+          "code": 17442486,
+          "comment": 2648511,
+          "blank": 3382248
         },
         {
           "language": "C/C++ Header",
           "files": 23781,
-          "code": 7204010,
-          "comment": 1394904,
-          "blank": 719184
+          "code": 7204268,
+          "comment": 1395017,
+          "blank": 719222
         },
         {
           "language": "reStructuredText",
           "files": 3386,
-          "code": 457942,
+          "code": 457953,
           "comment": 69684,
-          "blank": 167706
+          "blank": 167708
         },
         {
           "language": "JSON",
@@ -2766,15 +2773,15 @@
         {
           "language": "YAML",
           "files": 3715,
-          "code": 323719,
+          "code": 323734,
           "comment": 17220,
-          "blank": 68523
+          "blank": 68525
         },
         {
           "language": "Assembly",
           "files": 1340,
-          "code": 235770,
-          "comment": 102119,
+          "code": 235771,
+          "comment": 102118,
           "blank": 48760
         },
         {
@@ -2787,21 +2794,21 @@
         {
           "language": "Bourne Shell",
           "files": 999,
-          "code": 122782,
-          "comment": 21391,
-          "blank": 31294
+          "code": 122809,
+          "comment": 21393,
+          "blank": 31301
         },
         {
           "language": "make",
           "files": 2924,
-          "code": 52007,
+          "code": 52003,
           "comment": 12143,
-          "blank": 11184
+          "blank": 11181
         },
         {
           "language": "Python",
           "files": 201,
-          "code": 48504,
+          "code": 48507,
           "comment": 8460,
           "blank": 9693
         },
@@ -2953,6 +2960,13 @@
           "blank": 13
         },
         {
+          "language": "Snakemake",
+          "files": 3,
+          "code": 51,
+          "comment": 13,
+          "blank": 13
+        },
+        {
           "language": "Umka",
           "files": 2,
           "code": 45,
@@ -2988,18 +3002,18 @@
           "blank": 4
         },
         {
+          "language": "HTML",
+          "files": 1,
+          "code": 11,
+          "comment": 4,
+          "blank": 1
+        },
+        {
           "language": "INI",
           "files": 2,
           "code": 11,
           "comment": 0,
           "blank": 2
-        },
-        {
-          "language": "HTML",
-          "files": 1,
-          "code": 10,
-          "comment": 5,
-          "blank": 1
         },
         {
           "language": "sed",
@@ -5398,11 +5412,11 @@
       ]
     },
     {
-      "version": "6.12.120",
+      "version": "6.12.121",
       "series": "6.12",
-      "tarball": "linux-6.12.120.tar.xz",
-      "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.120.tar.xz",
-      "released": "2026-11-30",
+      "tarball": "linux-6.12.121.tar.xz",
+      "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.121.tar.xz",
+      "released": "2026-12-06",
       "files": 79,
       "bytes": 735270,
       "code": 9670,
@@ -5598,23 +5612,23 @@
         }
       ],
       "kernel_files": 76216,
-      "kernel_code": 28357705,
-      "kernel_comment": 4537836,
-      "kernel_blank": 4731449,
+      "kernel_code": 28360523,
+      "kernel_comment": 4538879,
+      "kernel_blank": 4732021,
       "languages": [
         {
           "language": "C",
           "files": 34661,
-          "code": 18396809,
-          "comment": 2778181,
-          "blank": 3571219
+          "code": 18399425,
+          "comment": 2779096,
+          "blank": 3571754
         },
         {
           "language": "C/C++ Header",
           "files": 25136,
-          "code": 7868010,
-          "comment": 1498201,
-          "blank": 752672
+          "code": 7868199,
+          "comment": 1498326,
+          "blank": 752707
         },
         {
           "language": "reStructuredText",
@@ -5640,16 +5654,16 @@
         {
           "language": "Assembly",
           "files": 1334,
-          "code": 231022,
-          "comment": 98663,
+          "code": 231023,
+          "comment": 98662,
           "blank": 48039
         },
         {
           "language": "Bourne Shell",
           "files": 1081,
-          "code": 133608,
-          "comment": 23460,
-          "blank": 34198
+          "code": 133624,
+          "comment": 23464,
+          "blank": 34203
         },
         {
           "language": "Text",
@@ -5668,9 +5682,9 @@
         {
           "language": "make",
           "files": 3030,
-          "code": 55746,
+          "code": 55742,
           "comment": 12895,
-          "blank": 12135
+          "blank": 12132
         },
         {
           "language": "SVG",
@@ -8547,22 +8561,22 @@
       ]
     },
     {
-      "version": "6.18.66",
+      "version": "6.18.67",
       "series": "6.18",
-      "tarball": "linux-6.18.66.tar.xz",
-      "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.66.tar.xz",
-      "released": "2026-11-30",
+      "tarball": "linux-6.18.67.tar.xz",
+      "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.67.tar.xz",
+      "released": "2026-12-06",
       "files": 243,
-      "bytes": 2413101,
-      "code": 36439,
-      "comment": 25383,
-      "blank": 7030,
+      "bytes": 2412977,
+      "code": 36434,
+      "comment": 25384,
+      "blank": 7029,
       "categories": [
         {
           "category": "Kernel crate",
           "purpose": "Safe Rust abstractions layered over the C kernel APIs",
           "files": 130,
-          "bytes": 1486708,
+          "bytes": 1486725,
           "code": 18491,
           "comment": 19067,
           "blank": 4042
@@ -8571,10 +8585,10 @@
           "category": "Drivers",
           "purpose": "Production device drivers written in Rust",
           "files": 64,
-          "bytes": 610017,
-          "code": 12693,
-          "comment": 3019,
-          "blank": 2208
+          "bytes": 609876,
+          "code": 12688,
+          "comment": 3020,
+          "blank": 2207
         },
         {
           "category": "pin-init crate",
@@ -8663,10 +8677,10 @@
           "category": "drivers/android (Android (binder))",
           "purpose": "",
           "files": 18,
-          "bytes": 332423,
-          "code": 6936,
-          "comment": 1417,
-          "blank": 1088
+          "bytes": 332282,
+          "code": 6931,
+          "comment": 1418,
+          "blank": 1087
         },
         {
           "category": "drivers/gpu (GPU / DRM)",
@@ -8713,8 +8727,8 @@
         },
         {
           "path": "drivers/android/binder/thread.rs",
-          "bytes": 63585,
-          "code": 1288
+          "bytes": 63517,
+          "code": 1284
         },
         {
           "path": "rust/pin-init/src/macros.rs",
@@ -8748,7 +8762,7 @@
         },
         {
           "path": "rust/kernel/str.rs",
-          "bytes": 37322,
+          "bytes": 37329,
           "code": 573
         },
         {
@@ -8783,23 +8797,23 @@
         }
       ],
       "kernel_files": 79671,
-      "kernel_code": 29459304,
-      "kernel_comment": 4681930,
-      "kernel_blank": 4920324,
+      "kernel_code": 29463278,
+      "kernel_comment": 4683414,
+      "kernel_blank": 4921100,
       "languages": [
         {
           "language": "C",
           "files": 35987,
-          "code": 19106821,
-          "comment": 2852215,
-          "blank": 3705746
+          "code": 19110418,
+          "comment": 2853511,
+          "blank": 3706455
         },
         {
           "language": "C/C++ Header",
           "files": 26011,
-          "code": 8053694,
-          "comment": 1536647,
-          "blank": 770722
+          "code": 8054050,
+          "comment": 1536831,
+          "blank": 770787
         },
         {
           "language": "JSON",
@@ -8811,7 +8825,7 @@
         {
           "language": "reStructuredText",
           "files": 3843,
-          "code": 522792,
+          "code": 522802,
           "comment": 79862,
           "blank": 191535
         },
@@ -8825,16 +8839,16 @@
         {
           "language": "Assembly",
           "files": 1355,
-          "code": 232512,
-          "comment": 99579,
+          "code": 232513,
+          "comment": 99578,
           "blank": 48159
         },
         {
           "language": "Bourne Shell",
           "files": 1177,
-          "code": 146598,
-          "comment": 25244,
-          "blank": 37456
+          "code": 146615,
+          "comment": 25249,
+          "blank": 37462
         },
         {
           "language": "Text",
@@ -8853,9 +8867,9 @@
         {
           "language": "make",
           "files": 3142,
-          "code": 57840,
-          "comment": 13085,
-          "blank": 12464
+          "code": 57838,
+          "comment": 13084,
+          "blank": 12461
         },
         {
           "language": "SVG",
@@ -8874,9 +8888,9 @@
         {
           "language": "Rust",
           "files": 243,
-          "code": 36439,
-          "comment": 25383,
-          "blank": 7030
+          "code": 36434,
+          "comment": 25384,
+          "blank": 7029
         },
         {
           "language": "XML",
@@ -11422,16 +11436,16 @@
       ]
     },
     {
-      "version": "7.3.7",
+      "version": "7.3.8",
       "series": "7.3",
-      "tarball": "linux-7.3.7.tar.xz",
-      "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.7.tar.xz",
-      "released": "2026-11-30",
+      "tarball": "linux-7.3.8.tar.xz",
+      "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.8.tar.xz",
+      "released": "2026-12-06",
       "files": 496,
-      "bytes": 6645867,
-      "code": 120086,
-      "comment": 55368,
-      "blank": 16366,
+      "bytes": 6645699,
+      "code": 120081,
+      "comment": 55369,
+      "blank": 16365,
       "categories": [
         {
           "category": "Vendored crates",
@@ -11446,7 +11460,7 @@
           "category": "Kernel crate",
           "purpose": "Safe Rust abstractions layered over the C kernel APIs",
           "files": 163,
-          "bytes": 2109160,
+          "bytes": 2109177,
           "code": 28036,
           "comment": 26551,
           "blank": 5935
@@ -11455,10 +11469,10 @@
           "category": "Drivers",
           "purpose": "Production device drivers written in Rust",
           "files": 102,
-          "bytes": 1054682,
-          "code": 22254,
-          "comment": 5161,
-          "blank": 3856
+          "bytes": 1054497,
+          "code": 22249,
+          "comment": 5162,
+          "blank": 3855
         },
         {
           "category": "pin-init crate",
@@ -11565,10 +11579,10 @@
           "category": "drivers/android (Android (binder))",
           "purpose": "",
           "files": 20,
-          "bytes": 358206,
-          "code": 7495,
-          "comment": 1491,
-          "blank": 1146
+          "bytes": 358021,
+          "code": 7490,
+          "comment": 1492,
+          "blank": 1145
         },
         {
           "category": "drivers/block (Block)",
@@ -11675,8 +11689,8 @@
         },
         {
           "path": "drivers/android/binder/thread.rs",
-          "bytes": 67754,
-          "code": 1377
+          "bytes": 67642,
+          "code": 1373
         },
         {
           "path": "rust/zerocopy/src/layout.rs",
@@ -11684,24 +11698,24 @@
           "code": 1254
         }
       ],
-      "kernel_files": 83386,
-      "kernel_code": 30993486,
-      "kernel_comment": 4929730,
-      "kernel_blank": 5144167,
+      "kernel_files": 83389,
+      "kernel_code": 30998509,
+      "kernel_comment": 4931228,
+      "kernel_blank": 5145066,
       "languages": [
         {
           "language": "C",
-          "files": 37372,
-          "code": 19938454,
-          "comment": 2971003,
-          "blank": 3862791
+          "files": 37374,
+          "code": 19943037,
+          "comment": 2972324,
+          "blank": 3863624
         },
         {
           "language": "C/C++ Header",
           "files": 27011,
-          "code": 8517264,
-          "comment": 1621829,
-          "blank": 799410
+          "code": 8517639,
+          "comment": 1621996,
+          "blank": 799470
         },
         {
           "language": "JSON",
@@ -11713,37 +11727,37 @@
         {
           "language": "reStructuredText",
           "files": 4064,
-          "code": 550897,
+          "code": 550902,
           "comment": 82759,
-          "blank": 200950
+          "blank": 200949
         },
         {
           "language": "YAML",
           "files": 5792,
-          "code": 530495,
+          "code": 530494,
           "comment": 26534,
           "blank": 107379
         },
         {
           "language": "Assembly",
           "files": 1345,
-          "code": 230119,
-          "comment": 99361,
+          "code": 230120,
+          "comment": 99360,
           "blank": 47643
         },
         {
           "language": "Bourne Shell",
-          "files": 1351,
-          "code": 164090,
-          "comment": 28370,
-          "blank": 41943
+          "files": 1352,
+          "code": 164152,
+          "comment": 28381,
+          "blank": 41954
         },
         {
           "language": "Rust",
           "files": 496,
-          "code": 120086,
-          "comment": 55368,
-          "blank": 16366
+          "code": 120081,
+          "comment": 55369,
+          "blank": 16365
         },
         {
           "language": "Python",
@@ -11762,9 +11776,9 @@
         {
           "language": "make",
           "files": 3210,
-          "code": 61598,
-          "comment": 13538,
-          "blank": 13184
+          "code": 61601,
+          "comment": 13537,
+          "blank": 13181
         },
         {
           "language": "SVG",
