@@ -12033,6 +12033,612 @@
           "blank": 2
         }
       ]
+    },
+    {
+      "version": "7.4",
+      "series": "7.4",
+      "tarball": "linux-7.4.tar.xz",
+      "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.4.tar.xz",
+      "released": "2026-12-21",
+      "files": 568,
+      "bytes": 7320561,
+      "code": 132253,
+      "comment": 59962,
+      "blank": 18339,
+      "categories": [
+        {
+          "category": "Vendored crates",
+          "purpose": "Third-party crates copied into the tree (syn, quote, proc-macro2, zerocopy) that the kernel's own Rust builds against",
+          "files": 211,
+          "bytes": 3449156,
+          "code": 68146,
+          "comment": 22527,
+          "blank": 6103
+        },
+        {
+          "category": "Kernel crate",
+          "purpose": "Safe Rust abstractions layered over the C kernel APIs",
+          "files": 169,
+          "bytes": 2195195,
+          "code": 29139,
+          "comment": 27616,
+          "blank": 6175
+        },
+        {
+          "category": "Drivers",
+          "purpose": "Production device drivers written in Rust",
+          "files": 129,
+          "bytes": 1254186,
+          "code": 26469,
+          "comment": 6466,
+          "blank": 4711
+        },
+        {
+          "category": "pin-init crate",
+          "purpose": "Safe in-place (pinned) initialisation primitives",
+          "files": 17,
+          "bytes": 246162,
+          "code": 4734,
+          "comment": 2065,
+          "blank": 653
+        },
+        {
+          "category": "Samples & examples",
+          "purpose": "Reference modules demonstrating the Rust API",
+          "files": 19,
+          "bytes": 59041,
+          "code": 1551,
+          "comment": 347,
+          "blank": 327
+        },
+        {
+          "category": "Procedural macros",
+          "purpose": "Compiler plumbing: module!, #[vtable], pin-data, etc.",
+          "files": 12,
+          "bytes": 79837,
+          "code": 1483,
+          "comment": 688,
+          "blank": 229
+        },
+        {
+          "category": "Kernel build tooling",
+          "purpose": "Codegen and helpers used during the kernel build",
+          "files": 3,
+          "bytes": 23345,
+          "code": 405,
+          "comment": 150,
+          "blank": 72
+        },
+        {
+          "category": "Core runtime & shims",
+          "purpose": "compiler_builtins, ffi and other crate-root shims",
+          "files": 3,
+          "bytes": 5373,
+          "code": 107,
+          "comment": 54,
+          "blank": 27
+        },
+        {
+          "category": "Library code",
+          "purpose": "Shared library-style Rust code",
+          "files": 1,
+          "bytes": 2864,
+          "code": 79,
+          "comment": 8,
+          "blank": 17
+        },
+        {
+          "category": "Generated bindings",
+          "purpose": "Auto-generated raw FFI bindings to C kernel symbols",
+          "files": 1,
+          "bytes": 3216,
+          "code": 78,
+          "comment": 24,
+          "blank": 13
+        },
+        {
+          "category": "UAPI bindings",
+          "purpose": "Raw bindings to the kernel's userspace API headers",
+          "files": 1,
+          "bytes": 1091,
+          "code": 29,
+          "comment": 8,
+          "blank": 5
+        },
+        {
+          "category": "Tooling & tests",
+          "purpose": "Out-of-tree tooling and test harnesses",
+          "files": 1,
+          "bytes": 503,
+          "code": 21,
+          "comment": 2,
+          "blank": 4
+        },
+        {
+          "category": "Other subsystems",
+          "purpose": "Rust code elsewhere in the tree",
+          "files": 1,
+          "bytes": 592,
+          "code": 12,
+          "comment": 7,
+          "blank": 3
+        }
+      ],
+      "drivers": [
+        {
+          "category": "drivers/gpu (GPU / DRM)",
+          "purpose": "",
+          "files": 103,
+          "bytes": 846721,
+          "code": 17783,
+          "comment": 4823,
+          "blank": 3341
+        },
+        {
+          "category": "drivers/android (Android (binder))",
+          "purpose": "",
+          "files": 20,
+          "bytes": 371448,
+          "code": 7772,
+          "comment": 1529,
+          "blank": 1175
+        },
+        {
+          "category": "drivers/block (Block)",
+          "purpose": "",
+          "files": 2,
+          "bytes": 10073,
+          "code": 313,
+          "comment": 11,
+          "blank": 60
+        },
+        {
+          "category": "drivers/pwm (pwm)",
+          "purpose": "",
+          "files": 1,
+          "bytes": 10948,
+          "code": 275,
+          "comment": 32,
+          "blank": 60
+        },
+        {
+          "category": "drivers/cpufreq (CPU frequency)",
+          "purpose": "",
+          "files": 1,
+          "bytes": 7006,
+          "code": 163,
+          "comment": 29,
+          "blank": 37
+        },
+        {
+          "category": "drivers/net (Networking)",
+          "purpose": "",
+          "files": 2,
+          "bytes": 7990,
+          "code": 163,
+          "comment": 42,
+          "blank": 38
+        }
+      ],
+      "largest_files": [
+        {
+          "path": "rust/syn/gen/visit.rs",
+          "bytes": 125443,
+          "code": 3933
+        },
+        {
+          "path": "rust/syn/gen/fold.rs",
+          "bytes": 137051,
+          "code": 3894
+        },
+        {
+          "path": "rust/syn/gen/visit_mut.rs",
+          "bytes": 127630,
+          "code": 3750
+        },
+        {
+          "path": "rust/syn/expr.rs",
+          "bytes": 141825,
+          "code": 3377
+        },
+        {
+          "path": "rust/syn/gen/debug.rs",
+          "bytes": 127428,
+          "code": 3235
+        },
+        {
+          "path": "rust/zerocopy/src/layout.rs",
+          "bytes": 238173,
+          "code": 3232
+        },
+        {
+          "path": "rust/zerocopy/src/lib.rs",
+          "bytes": 305421,
+          "code": 3070
+        },
+        {
+          "path": "rust/syn/item.rs",
+          "bytes": 121565,
+          "code": 3001
+        },
+        {
+          "path": "rust/syn/gen/hash.rs",
+          "bytes": 76985,
+          "code": 2873
+        },
+        {
+          "path": "rust/syn/gen/eq.rs",
+          "bytes": 93199,
+          "code": 2303
+        },
+        {
+          "path": "rust/syn/gen/clone.rs",
+          "bytes": 76399,
+          "code": 2264
+        },
+        {
+          "path": "rust/pin-init/internal/src/pin_data.rs",
+          "bytes": 76237,
+          "code": 1631
+        },
+        {
+          "path": "rust/syn/lit.rs",
+          "bytes": 55843,
+          "code": 1523
+        },
+        {
+          "path": "rust/zerocopy/src/impls.rs",
+          "bytes": 106203,
+          "code": 1475
+        },
+        {
+          "path": "drivers/android/binder/process.rs",
+          "bytes": 65709,
+          "code": 1438
+        }
+      ],
+      "kernel_files": 84273,
+      "kernel_code": 31470486,
+      "kernel_comment": 5004997,
+      "kernel_blank": 5202906,
+      "languages": [
+        {
+          "language": "C",
+          "files": 37792,
+          "code": 20181017,
+          "comment": 3012163,
+          "blank": 3906172
+        },
+        {
+          "language": "C/C++ Header",
+          "files": 27105,
+          "code": 8695587,
+          "comment": 1645480,
+          "blank": 802680
+        },
+        {
+          "language": "JSON",
+          "files": 841,
+          "code": 564580,
+          "comment": 0,
+          "blank": 2
+        },
+        {
+          "language": "reStructuredText",
+          "files": 4121,
+          "code": 562059,
+          "comment": 84178,
+          "blank": 204830
+        },
+        {
+          "language": "YAML",
+          "files": 5974,
+          "code": 550549,
+          "comment": 27394,
+          "blank": 111377
+        },
+        {
+          "language": "Assembly",
+          "files": 1345,
+          "code": 228918,
+          "comment": 99014,
+          "blank": 47515
+        },
+        {
+          "language": "Bourne Shell",
+          "files": 1453,
+          "code": 171255,
+          "comment": 30269,
+          "blank": 43639
+        },
+        {
+          "language": "Rust",
+          "files": 568,
+          "code": 132253,
+          "comment": 59962,
+          "blank": 18339
+        },
+        {
+          "language": "Python",
+          "files": 464,
+          "code": 100023,
+          "comment": 21752,
+          "blank": 23419
+        },
+        {
+          "language": "Text",
+          "files": 890,
+          "code": 84190,
+          "comment": 0,
+          "blank": 18652
+        },
+        {
+          "language": "make",
+          "files": 3234,
+          "code": 62258,
+          "comment": 13667,
+          "blank": 13378
+        },
+        {
+          "language": "SVG",
+          "files": 87,
+          "code": 56094,
+          "comment": 1311,
+          "blank": 98
+        },
+        {
+          "language": "Perl",
+          "files": 59,
+          "code": 34127,
+          "comment": 4472,
+          "blank": 6557
+        },
+        {
+          "language": "XML",
+          "files": 32,
+          "code": 23109,
+          "comment": 1722,
+          "blank": 1517
+        },
+        {
+          "language": "PO File",
+          "files": 7,
+          "code": 4336,
+          "comment": 1269,
+          "blank": 1106
+        },
+        {
+          "language": "yacc",
+          "files": 9,
+          "code": 4288,
+          "comment": 423,
+          "blank": 640
+        },
+        {
+          "language": "Bourne Again Shell",
+          "files": 25,
+          "code": 2626,
+          "comment": 387,
+          "blank": 696
+        },
+        {
+          "language": "lex",
+          "files": 9,
+          "code": 2062,
+          "comment": 336,
+          "blank": 348
+        },
+        {
+          "language": "C++",
+          "files": 10,
+          "code": 2043,
+          "comment": 157,
+          "blank": 382
+        },
+        {
+          "language": "awk",
+          "files": 19,
+          "code": 1907,
+          "comment": 514,
+          "blank": 400
+        },
+        {
+          "language": "CSV",
+          "files": 11,
+          "code": 1414,
+          "comment": 0,
+          "blank": 126
+        },
+        {
+          "language": "Logos",
+          "files": 11,
+          "code": 1112,
+          "comment": 0,
+          "blank": 174
+        },
+        {
+          "language": "Jinja Template",
+          "files": 111,
+          "code": 919,
+          "comment": 111,
+          "blank": 76
+        },
+        {
+          "language": "Markdown",
+          "files": 10,
+          "code": 638,
+          "comment": 3,
+          "blank": 206
+        },
+        {
+          "language": "NAnt script",
+          "files": 2,
+          "code": 629,
+          "comment": 0,
+          "blank": 171
+        },
+        {
+          "language": "XML (Qt/GTK)",
+          "files": 1,
+          "code": 486,
+          "comment": 0,
+          "blank": 50
+        },
+        {
+          "language": "XSD",
+          "files": 1,
+          "code": 349,
+          "comment": 9,
+          "blank": 46
+        },
+        {
+          "language": "CSS",
+          "files": 4,
+          "code": 244,
+          "comment": 100,
+          "blank": 72
+        },
+        {
+          "language": "Cucumber",
+          "files": 1,
+          "code": 197,
+          "comment": 97,
+          "blank": 40
+        },
+        {
+          "language": "TeX",
+          "files": 1,
+          "code": 155,
+          "comment": 73,
+          "blank": 6
+        },
+        {
+          "language": "TNSDL",
+          "files": 2,
+          "code": 140,
+          "comment": 0,
+          "blank": 33
+        },
+        {
+          "language": "Windows Module Definition",
+          "files": 2,
+          "code": 137,
+          "comment": 0,
+          "blank": 20
+        },
+        {
+          "language": "Snakemake",
+          "files": 5,
+          "code": 136,
+          "comment": 14,
+          "blank": 15
+        },
+        {
+          "language": "Linker Script",
+          "files": 5,
+          "code": 126,
+          "comment": 11,
+          "blank": 25
+        },
+        {
+          "language": "Clojure",
+          "files": 36,
+          "code": 95,
+          "comment": 0,
+          "blank": 1
+        },
+        {
+          "language": "m4",
+          "files": 1,
+          "code": 95,
+          "comment": 1,
+          "blank": 15
+        },
+        {
+          "language": "XSLT",
+          "files": 5,
+          "code": 61,
+          "comment": 26,
+          "blank": 13
+        },
+        {
+          "language": "Umka",
+          "files": 2,
+          "code": 54,
+          "comment": 0,
+          "blank": 20
+        },
+        {
+          "language": "TOML",
+          "files": 4,
+          "code": 38,
+          "comment": 13,
+          "blank": 10
+        },
+        {
+          "language": "MATLAB",
+          "files": 1,
+          "code": 35,
+          "comment": 37,
+          "blank": 17
+        },
+        {
+          "language": "INI",
+          "files": 3,
+          "code": 34,
+          "comment": 0,
+          "blank": 6
+        },
+        {
+          "language": "vim script",
+          "files": 1,
+          "code": 27,
+          "comment": 12,
+          "blank": 3
+        },
+        {
+          "language": "HTML",
+          "files": 2,
+          "code": 25,
+          "comment": 5,
+          "blank": 4
+        },
+        {
+          "language": "Ruby",
+          "files": 1,
+          "code": 25,
+          "comment": 0,
+          "blank": 4
+        },
+        {
+          "language": "Velocity Template Language",
+          "files": 1,
+          "code": 15,
+          "comment": 0,
+          "blank": 0
+        },
+        {
+          "language": "CMake",
+          "files": 2,
+          "code": 7,
+          "comment": 10,
+          "blank": 2
+        },
+        {
+          "language": "Fortran 77",
+          "files": 2,
+          "code": 7,
+          "comment": 0,
+          "blank": 2
+        },
+        {
+          "language": "sed",
+          "files": 1,
+          "code": 5,
+          "comment": 5,
+          "blank": 2
+        }
+      ]
     }
   ]
 }
