@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-26",
+  "generated_utc": "2027-01-01",
   "cloc_version": "2.06",
   "floor": "6.0",
   "source": "https://cdn.kernel.org/pub/linux/kernel",
@@ -340,11 +340,11 @@
       ]
     },
     {
-      "version": "6.1.196",
+      "version": "6.1.197",
       "series": "6.1",
-      "tarball": "linux-6.1.196.tar.xz",
-      "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.1.196.tar.xz",
-      "released": "2026-12-19",
+      "tarball": "linux-6.1.197.tar.xz",
+      "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.1.197.tar.xz",
+      "released": "2026-12-30",
       "files": 29,
       "bytes": 353491,
       "code": 4877,
@@ -494,21 +494,21 @@
         }
       ],
       "kernel_files": 69570,
-      "kernel_code": 25506800,
-      "kernel_comment": 4164713,
-      "kernel_blank": 4319609,
+      "kernel_code": 25506875,
+      "kernel_comment": 4164723,
+      "kernel_blank": 4319623,
       "languages": [
         {
           "language": "C",
           "files": 32011,
-          "code": 16794597,
-          "comment": 2587361,
-          "blank": 3270305
+          "code": 16794667,
+          "comment": 2587371,
+          "blank": 3270319
         },
         {
           "language": "C/C++ Header",
           "files": 23271,
-          "code": 6979970,
+          "code": 6979975,
           "comment": 1349287,
           "blank": 702929
         },
@@ -2556,11 +2556,11 @@
       ]
     },
     {
-      "version": "6.6.166",
+      "version": "6.6.167",
       "series": "6.6",
-      "tarball": "linux-6.6.166.tar.xz",
-      "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.166.tar.xz",
-      "released": "2026-12-19",
+      "tarball": "linux-6.6.167.tar.xz",
+      "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.6.167.tar.xz",
+      "released": "2026-12-30",
       "files": 61,
       "bytes": 663419,
       "code": 8704,
@@ -2738,21 +2738,21 @@
         }
       ],
       "kernel_files": 72068,
-      "kernel_code": 26517815,
-      "kernel_comment": 4294178,
-      "kernel_blank": 4479369,
+      "kernel_code": 26517898,
+      "kernel_comment": 4294191,
+      "kernel_blank": 4479383,
       "languages": [
         {
           "language": "C",
           "files": 32946,
-          "code": 17446258,
-          "comment": 2649971,
-          "blank": 3382936
+          "code": 17446336,
+          "comment": 2649984,
+          "blank": 3382950
         },
         {
           "language": "C/C++ Header",
           "files": 23782,
-          "code": 7204579,
+          "code": 7204584,
           "comment": 1395135,
           "blank": 719272
         },
@@ -5412,11 +5412,11 @@
       ]
     },
     {
-      "version": "6.12.123",
+      "version": "6.12.124",
       "series": "6.12",
-      "tarball": "linux-6.12.123.tar.xz",
-      "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.123.tar.xz",
-      "released": "2026-12-19",
+      "tarball": "linux-6.12.124.tar.xz",
+      "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.124.tar.xz",
+      "released": "2026-12-30",
       "files": 79,
       "bytes": 735270,
       "code": 9670,
@@ -5612,21 +5612,21 @@
         }
       ],
       "kernel_files": 76221,
-      "kernel_code": 28365542,
-      "kernel_comment": 4541088,
-      "kernel_blank": 4732940,
+      "kernel_code": 28365646,
+      "kernel_comment": 4541099,
+      "kernel_blank": 4732954,
       "languages": [
         {
           "language": "C",
           "files": 34664,
-          "code": 18403955,
-          "comment": 2781057,
-          "blank": 3572586
+          "code": 18404051,
+          "comment": 2781068,
+          "blank": 3572600
         },
         {
           "language": "C/C++ Header",
           "files": 25138,
-          "code": 7868628,
+          "code": 7868636,
           "comment": 1498570,
           "blank": 752787
         },
